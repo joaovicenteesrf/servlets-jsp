@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Projeto</title>
+</head>
+<body>
+<h2>Calcular valor total do projeto</h2>
+
+<form action="project" method="post">
+    <label>Horas totais do projeto:</label>
+    <input type="number" name="horas" required><br><br>
+
+    <label>Valor da hora (R$):</label>
+    <input type="number" name="valorHora" step="0.01" required><br><br>
+
+    <label>Linguagem de programação:</label>
+    <select name="linguagem" required>
+        <option value="">Selecione</option>
+        <option value="Java">Java</option>
+        <option value="Python">Python</option>
+        <option value="JavaScript">JavaScript</option>
+        <option value="C#">C#</option>
+    </select><br><br>
+
+    <button type="submit">Calcular</button>
+</form>
+</body>
+</html>
