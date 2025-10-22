@@ -15,5 +15,6 @@
 
     <br>
     <a href="form.html">Calcular novamente</a>
+    <a href="home.html">Voltar para Home</a>
 </body>
 </html>

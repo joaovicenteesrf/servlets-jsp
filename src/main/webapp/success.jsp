@@ -13,6 +13,6 @@
     <p><strong>Nome:</strong> <%= user.getName() %></p>
     <p><strong>E-mail:</strong> <%= user.getEmail() %></p>
 
-    <a href="index.jsp">Voltar</a>
+    <a href="home.html">Voltar para Home</a>
 </body>
 </html>

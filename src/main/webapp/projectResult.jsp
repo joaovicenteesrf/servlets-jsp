@@ -24,5 +24,6 @@
 
     <br>
     <a href="projectForm.html">Calcular outro projeto</a>
+    <a href="home.html">Voltar para Home</a>
 </body>
 </html>

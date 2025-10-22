@@ -14,5 +14,6 @@
 
 <br>
 <a href="salario.html">Calcular novamente</a>
+<a href="home.html">Voltar para Home</a>
 </body>
 </html>
